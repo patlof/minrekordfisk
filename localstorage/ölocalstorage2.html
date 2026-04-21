@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <span id="firstName">Förnamn</span>
+    <span id="lastName">Efternamn</span>
+
+    <script>
+      const firstName = window.localStorage.getItem("first-name");
+      const lastName = window.localStorage.getItem("last-name");
+
+      document.getElementById("firstName").textContent = firstName;
+      document.getElementById("lastName").textContent = lastName;
+    </script>
+  </body>
+</html>
